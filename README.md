@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/skwanz001/makefun-futoshiki-blitz-1217/reward.svg)](https://make.fun/c/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
 
 Fast Futoshiki batch solver in pure-stdlib Python (`main.py`), entered in
-make.fun's "Futoshiki Blitz: Fastest Inequality Grid Solver" bounty.
+make.fun's ["Futoshiki Blitz: Fastest Inequality Grid Solver"](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
+bounty ([competition page](https://make.fun/c/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)).
 
 Strategy: bitmask domains with queue-driven propagation (a singleton's value
 leaves its row and column; every inequality trims the smaller cell below the
